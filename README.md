@@ -49,7 +49,7 @@ ai-resume-analyzer/
 ├── uploads/
 ├── requirements.txt
 ├── README.md
-└── .env
+└── .env (local only, not committed)
 ```
 
 ---
